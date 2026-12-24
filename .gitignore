@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+fuzz/
+server.py
+server.log
+.tok
+native/
+harness/
+assets/
