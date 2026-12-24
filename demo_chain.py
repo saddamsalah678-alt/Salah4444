@@ -15,12 +15,13 @@ Usage: python3 demo_chain.py <polyglot.jpg> [arcname]
 import ctypes
 import os
 import socket
+import platform
 import sys
 import tempfile
 import threading
 import zipfile
 
-ARC = "lib/x86_64/libstage.so"
+ARC = "lib/arm64-v8a/libstage.so" if platform.machine().lower() in ("aarch64", "arm64") else "lib/x86_64/libstage.so"
 
 
 def read_line(conn, buf):
